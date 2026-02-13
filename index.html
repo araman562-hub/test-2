@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="English pronunciation tutor - learn pronunciation with AI">
+  <title>Antokha - English Pronunciation Tutor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-content">
+      <div class="logo">
+        <div class="logo-icon">🎙</div>
+        <div>
+          <h1>Antokha</h1>
+          <p>AI-powered pronunciation tutor</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Practice clear English pronunciation</h2>
+    <p>Track lips and jaw movement, recognize speech, and practice with your AI tutor.</p>
+  </section>
+
+  <main class="main">
+    <div class="practice-card">
+      <h2 class="card-title">تدريب النطق</h2>
+
+      <div class="camera-controls">
+        <button id="camera-btn" class="btn btn-camera">Start lip tracking</button>
+      </div>
+      <p id="face-error" class="error-msg"></p>
+
+      <div class="video-section">
+        <h3 class="section-label">Face camera</h3>
+        <div class="video-wrapper">
+          <video id="video" class="camera-video" autoplay playsinline muted></video>
+          <div class="video-placeholder" id="video-placeholder">
+            <span>Click "Start lip tracking" to turn on the camera.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lips-section">
+        <h3 class="section-label">Read the lips and jaw</h3>
+        <div class="lips-wrapper">
+          <canvas id="mouth-canvas"></canvas>
+          <span id="target-word" class="target-word"></span>
+        </div>
+      </div>
+
+      <div class="speech-controls">
+        <button id="speech-btn" class="btn btn-speech">Start recording </button>
+      </div>
+      <p id="speech-error" class="error-msg"></p>
+
+      <div id="transcript-box" class="transcript-box hidden">
+        <p id="transcript"></p>
+      </div>
+
+      <div class="lesson">
+        <p class="word"><span id="word"></span> <span id="phonetics" class="phonetics"></span></p>
+        <button id="hear-btn" class="btn btn-hear"> Hear the correct pronunciation</button>
+        <p id="tip" class="tip"></p>
+        <p id="feedback-msg" class="feedback-msg"></p>
+      </div>
+
+      <div class="nav-buttons">
+        <button id="prev-btn" class="btn btn-nav">Previous ←</button>
+        <button id="next-btn" class="btn btn-nav">Next →</button>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
